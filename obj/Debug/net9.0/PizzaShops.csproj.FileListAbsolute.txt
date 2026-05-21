@@ -1,0 +1,14 @@
+C:\My_Data\University-courses\design-pattern\project-design-pattern\PizzaShops\bin\Debug\net9.0\PizzaShops.exe
+C:\My_Data\University-courses\design-pattern\project-design-pattern\PizzaShops\bin\Debug\net9.0\PizzaShops.deps.json
+C:\My_Data\University-courses\design-pattern\project-design-pattern\PizzaShops\bin\Debug\net9.0\PizzaShops.runtimeconfig.json
+C:\My_Data\University-courses\design-pattern\project-design-pattern\PizzaShops\bin\Debug\net9.0\PizzaShops.dll
+C:\My_Data\University-courses\design-pattern\project-design-pattern\PizzaShops\bin\Debug\net9.0\PizzaShops.pdb
+C:\My_Data\University-courses\design-pattern\project-design-pattern\PizzaShops\obj\Debug\net9.0\PizzaShops.GeneratedMSBuildEditorConfig.editorconfig
+C:\My_Data\University-courses\design-pattern\project-design-pattern\PizzaShops\obj\Debug\net9.0\PizzaShops.AssemblyInfoInputs.cache
+C:\My_Data\University-courses\design-pattern\project-design-pattern\PizzaShops\obj\Debug\net9.0\PizzaShops.AssemblyInfo.cs
+C:\My_Data\University-courses\design-pattern\project-design-pattern\PizzaShops\obj\Debug\net9.0\PizzaShops.csproj.CoreCompileInputs.cache
+C:\My_Data\University-courses\design-pattern\project-design-pattern\PizzaShops\obj\Debug\net9.0\PizzaShops.dll
+C:\My_Data\University-courses\design-pattern\project-design-pattern\PizzaShops\obj\Debug\net9.0\refint\PizzaShops.dll
+C:\My_Data\University-courses\design-pattern\project-design-pattern\PizzaShops\obj\Debug\net9.0\PizzaShops.pdb
+C:\My_Data\University-courses\design-pattern\project-design-pattern\PizzaShops\obj\Debug\net9.0\PizzaShops.genruntimeconfig.cache
+C:\My_Data\University-courses\design-pattern\project-design-pattern\PizzaShops\obj\Debug\net9.0\ref\PizzaShops.dll
