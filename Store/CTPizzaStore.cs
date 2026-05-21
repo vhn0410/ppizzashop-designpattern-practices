@@ -2,24 +2,13 @@
 
 public class CTPizzaStore : PizzaStore
 {
-    protected override Pizza CreatePizza(string type)
+    public CTPizzaStore() : base()
     {
-        Pizza pizza;
-        switch(type)
-        {
-            case "cheese": 
-                pizza = new CTCheesePizza();
-                break;
-            case "greek": 
-                pizza = new CTGreekPizza();
-                break;
-            case "pepperoni": 
-                pizza = new CTPepperoniPizza();
-                break;
-            default: 
-                throw new Exception("We do not have " + type + " pizza.");
-        }
-
-        return pizza;
     }
+
+    public CTPizzaStore(IPizzaRepository pizzaRepository) : base(pizzaRepository)
+    {
+    }
+
+    protected override string StoreCode => "CT";
 }

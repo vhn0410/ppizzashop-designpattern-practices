@@ -1,11 +1,23 @@
 ﻿namespace PizzaShops;
 
-public abstract class Pizza
+public class Pizza
 {
-    protected string Name;
-    protected string Dough;
-    protected string Sauce;
-    protected List<string> Toppings = new ();
+    public string Name { get; protected set; } = string.Empty;
+    public string Dough { get; protected set; } = string.Empty;
+    public string Sauce { get; protected set; } = string.Empty;
+    public List<string> Toppings { get; protected set; } = new();
+
+    public Pizza()
+    {
+    }
+
+    public Pizza(PizzaDefinition definition)
+    {
+        Name = definition.Name;
+        Dough = definition.Dough;
+        Sauce = definition.Sauce;
+        Toppings = definition.Toppings.ToList();
+    }
 
     public void Prepare()
     {
@@ -13,11 +25,11 @@ public abstract class Pizza
         System.Console.WriteLine("Tossing..." + Dough);
         System.Console.WriteLine("Adding..." + Sauce);
         System.Console.WriteLine("Adding toppings:");
-        Toppings?.ForEach((topping) => System.Console.WriteLine("\t"+topping));
+        Toppings?.ForEach((topping) => System.Console.WriteLine("\t" + topping));
     }
     public void Bake()
     {
-        System.Console.WriteLine("Baking "+Name+" in 30 mins");
+        System.Console.WriteLine("Baking " + Name + " in 30 mins");
     }
     public void Cut()
     {
@@ -27,5 +39,4 @@ public abstract class Pizza
     {
         System.Console.WriteLine("Boxing " + Name);
     }
-
 }

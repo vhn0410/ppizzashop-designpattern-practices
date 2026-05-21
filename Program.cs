@@ -1,20 +1,13 @@
 ﻿using PizzaShops;
 
+var pizzaRepository = new InMemoryPizzaRepository();
 var pizzaStoreLocation = 1;
-PizzaStore pizzaStore;
-switch(pizzaStoreLocation)
+PizzaStore pizzaStore = pizzaStoreLocation switch
 {
-    case 1: 
-        pizzaStore = new AGPizzaStore();
-        break;
-    case 2:
-        pizzaStore = new CTPizzaStore();
-        break;
-    case 3:
-        pizzaStore = new HCMPizzaStore();
-        break;
-    default: 
-        throw new Exception("We do not have a store in this location.");
+    1 => new AGPizzaStore(pizzaRepository),
+    2 => new CTPizzaStore(pizzaRepository),
+    3 => new HCMPizzaStore(pizzaRepository),
+    _ => throw new Exception("We do not have a store in this location."),
 };
 
 pizzaStore.OrderPizza("greek");

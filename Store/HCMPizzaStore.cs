@@ -2,24 +2,13 @@
 
 public class HCMPizzaStore : PizzaStore
 {
-    protected override Pizza CreatePizza(string type)
+    public HCMPizzaStore() : base()
     {
-        Pizza pizza;
-        switch(type)
-        {
-            case "cheese": 
-                pizza = new HCMCheesePizza();
-                break;
-            case "greek": 
-                pizza = new HCMGreekPizza();
-                break;
-            case "pepperoni": 
-                pizza = new HCMPepperoniPizza();
-                break;
-            default: 
-                throw new Exception("We do not have " + type + " pizza.");
-        }
-
-        return pizza;
     }
+
+    public HCMPizzaStore(IPizzaRepository pizzaRepository) : base(pizzaRepository)
+    {
+    }
+
+    protected override string StoreCode => "HCM";
 }

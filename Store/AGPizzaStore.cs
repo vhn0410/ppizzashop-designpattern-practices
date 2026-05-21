@@ -2,24 +2,13 @@
 
 public class AGPizzaStore : PizzaStore
 {
-    protected override Pizza CreatePizza(string type)
+    public AGPizzaStore() : base()
     {
-        Pizza pizza;
-        switch(type)
-        {
-            case "cheese": 
-                pizza = new AGCheesePizza();
-                break;
-            case "greek": 
-                pizza = new AGGreekPizza();
-                break;
-            case "pepperoni": 
-                pizza = new AGPepperoniPizza();
-                break;
-            default: 
-                throw new Exception("We do not have " + type + " pizza.");
-        }
-
-        return pizza;
     }
+
+    public AGPizzaStore(IPizzaRepository pizzaRepository) : base(pizzaRepository)
+    {
+    }
+
+    protected override string StoreCode => "AG";
 }

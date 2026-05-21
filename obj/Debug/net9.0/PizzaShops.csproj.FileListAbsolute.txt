@@ -12,3 +12,4 @@ C:\My_Data\University-courses\design-pattern\project-design-pattern\PizzaShops\o
 C:\My_Data\University-courses\design-pattern\project-design-pattern\PizzaShops\obj\Debug\net9.0\PizzaShops.pdb
 C:\My_Data\University-courses\design-pattern\project-design-pattern\PizzaShops\obj\Debug\net9.0\PizzaShops.genruntimeconfig.cache
 C:\My_Data\University-courses\design-pattern\project-design-pattern\PizzaShops\obj\Debug\net9.0\ref\PizzaShops.dll
+C:\My_Data\University-courses\design-pattern\project-design-pattern\PizzaShops\obj\Debug\net9.0\PizzaShops.sourcelink.json
